@@ -188,10 +188,6 @@ jupyter>=1.0.0
 4. Push to branch (`git push origin feature/analysis-enhancement`)
 5. Open a Pull Request
 
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
 ## 🙏 Acknowledgments
 
 - **Data Source**: NYC Open Data / Educational datasets
@@ -200,8 +196,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📧 Contact
 
-For questions or suggestions, please open an issue on GitHub.
-
----
-
-*Last updated: December 2026*
+**Md. Golam Mahmud** - [GitHub](https://github.com/1000yearsoldguy) | [LinkedIn](https://linkedin.com/in/gmnafiz)
